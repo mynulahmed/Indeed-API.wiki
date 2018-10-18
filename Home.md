@@ -1,5 +1,8 @@
 # How to use Indeed-API
 
+## NuGet Published Package
+https://www.nuget.org/packages/Indeed-API_Mynul_Ahmed/1.0.0
+
 ## Dependencies
 Newtonsoft.Json 11.0.2
 https://www.nuget.org/packages/Newtonsoft.Json/
